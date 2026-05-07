@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<section class="seccion-formulario">
+
+  <div class="contenedor">
+
+    <h1 class="titulo">Formulario de Contacto</h1>
+
+    <form class="formulario" action="recibido.html" method="GET">
+
+      <div class="grupo">
+        <label>Nombre</label>
+        <input type="text" name="nombre">
+      </div>
+
+      <div class="grupo">
+        <label>Apellido</label>
+        <input type="text" name="apellido" required>
+      </div>
+
+      <div class="grupo">
+        <label>Edad</label>
+        <input type="number" name="edad" min="18" max="120" placeholder="Entre 18 y 120">
+      </div>
+
+      <div class="grupo">
+        <label>Email</label>
+        <input type="email" name="email" required>
+      </div>
+
+      <div class="grupo">
+        <label>Fecha</label>
+        <input type="date" name="fecha">
+      </div>
+
+      <div class="grupo">
+        <label>Asunto</label>
+        <input type="text" name="asunto" required>
+      </div>
+
+      <div class="grupo">
+        <label>Comentario</label>
+        <textarea name="comentario" maxlength="150"></textarea>
+      </div>
+
+      <div class="grupo grupo-boton">
+        <input type="submit" value="Enviar" class="btn">
+      </div>
+
+    </form>
+
+  </div>
+
+</section>
+
+</body>
+</html>
